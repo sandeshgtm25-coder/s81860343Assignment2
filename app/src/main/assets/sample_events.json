@@ -1,0 +1,149 @@
+{
+  "entities": [
+    {
+      "title": "Sydney Harbour Music Festival",
+      "category": "Music",
+      "date": "15 August 2026",
+      "time": "4:00 PM",
+      "location": "Sydney Opera House Forecourt",
+      "organiser": "Sydney Live Events",
+      "price": "$65",
+      "shortSummary": "A vibrant outdoor music festival on the harbour featuring local DJs and live bands.",
+      "description": "Join thousands of music lovers as the Sydney Opera House Forecourt transforms into an open-air stage overlooking the harbour. The festival showcases a curated line-up of local DJs, indie bands, and emerging Australian artists across two stages, running from late afternoon into the evening. Food trucks, licensed bars, and chill-out lounge areas surround the main stage, giving guests plenty of space to relax between sets. Whether you're into electronic, indie rock, or acoustic sets, there's something for every taste. Bring a picnic rug for the lawn area or dance up front near the stage as the sun sets over the harbour.",
+      "imageUrl": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "title": "Taste of Sydney Food & Wine Festival",
+      "category": "Food",
+      "date": "22 August 2026",
+      "time": "11:00 AM",
+      "location": "Centennial Park, Sydney",
+      "organiser": "Taste Events Australia",
+      "price": "$35",
+      "shortSummary": "A weekend food festival featuring Sydney's best restaurants, street food, and boutique wineries.",
+      "description": "Taste of Sydney brings together the city's most loved restaurants, up-and-coming chefs, and boutique wineries for a weekend of indulgence in the leafy surrounds of Centennial Park. Sample signature dishes from award-winning kitchens, watch live cooking demonstrations from local chefs, and pair your tastings with wines from regional NSW producers. There's a dedicated craft beer garden, artisan coffee stalls, and a kids' cooking zone for younger visitors. Entry includes a tasting crown redeemable for dishes and drinks across the festival grounds, so you can graze your way through everything on offer at your own pace.",
+      "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "title": "Sydney Tech Innovation Summit",
+      "category": "Technology",
+      "date": "3 September 2026",
+      "time": "9:00 AM",
+      "location": "ICC Sydney, Darling Harbour",
+      "organiser": "TechForward Australia",
+      "price": "$120",
+      "shortSummary": "A full-day summit bringing together startups, developers, and investors to explore emerging technology.",
+      "description": "The Sydney Tech Innovation Summit is a full-day conference at the International Convention Centre bringing together developers, startup founders, and investors from across the Asia-Pacific region. The program features keynote talks on artificial intelligence, cloud infrastructure, and cybersecurity, alongside hands-on workshops covering mobile development and product design. A dedicated startup pitch stage gives early-stage founders the chance to present to a panel of venture capitalists, while the expo floor hosts booths from leading local and international tech companies. Networking breaks and an evening drinks reception round out a day built for making genuine industry connections.",
+      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "title": "Sydney Harbour Fun Run",
+      "category": "Sports",
+      "date": "13 September 2026",
+      "time": "7:00 AM",
+      "location": "Bondi Beach to Bronte, Sydney",
+      "organiser": "Sydney Running Festival Co.",
+      "price": "$45",
+      "shortSummary": "A scenic 10km coastal fun run from Bondi to Bronte, open to all fitness levels.",
+      "description": "Lace up for a morning of fresh sea air and stunning coastal views on this 10km fun run along Sydney's eastern beaches. The course starts at Bondi Beach and winds along the coastal path through Tamarama before finishing at Bronte Park, with plenty of water stations and cheer squads along the way. The event welcomes runners and walkers of every fitness level, with a shorter 5km option available for families and first-timers. Finisher medals, a post-race breakfast, and live music at the finish line make this as much a community celebration as it is a race.",
+      "imageUrl": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "title": "Sydney Contemporary Art Walk",
+      "category": "Art",
+      "date": "27 September 2026",
+      "time": "10:00 AM",
+      "location": "The Rocks, Sydney",
+      "organiser": "Sydney Arts Collective",
+      "price": "Free",
+      "shortSummary": "A self-guided walking tour through The Rocks' galleries, laneway murals, and pop-up art installations.",
+      "description": "Explore the historic laneways of The Rocks on this self-guided art walk, featuring pop-up exhibitions from over twenty local contemporary artists alongside the neighbourhood's established galleries. Large-scale murals and interactive installations are set up along cobblestone streets and hidden courtyards, with a printed map and audio guide helping visitors navigate between stops at their own pace. Several galleries stay open late with artist talks and live painting demonstrations throughout the day. It's a relaxed, family-friendly way to spend an afternoon discovering emerging Australian talent against the backdrop of one of Sydney's oldest neighbourhoods.",
+      "imageUrl": "https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "title": "Sydney Comedy Night Live",
+      "category": "Comedy",
+      "date": "9 October 2026",
+      "time": "8:00 PM",
+      "location": "Enmore Theatre, Sydney",
+      "organiser": "Laugh Track Productions",
+      "price": "$40",
+      "shortSummary": "An evening of stand-up comedy featuring a line-up of Australia's sharpest touring comedians.",
+      "description": "Settle in for a night of laughs at the historic Enmore Theatre, where five of Australia's most in-demand stand-up comedians take the stage for an evening of fresh, fast-paced material. The line-up mixes seasoned headliners with breakout acts fresh off national tours and festival circuits, hosted by a compere who keeps the energy high between sets. The theatre's intimate layout means there's not a bad seat in the house, and the bar stays open throughout the show. Doors open early for those who want a pre-show drink, with the show running for roughly two hours including an interval.",
+      "imageUrl": "https://images.unsplash.com/photo-1543584756-8f40a802e14f?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "title": "Sunrise Yoga & Wellness Retreat",
+      "category": "Wellness",
+      "date": "18 October 2026",
+      "time": "6:00 AM",
+      "location": "Bondi Beach, Sydney",
+      "organiser": "Zen Sydney Wellness",
+      "price": "$25",
+      "shortSummary": "A morning of guided yoga, breathwork, and meditation on the sand as the sun rises over Bondi.",
+      "description": "Start your day with an hour-long guided yoga and breathwork session on the sand at Bondi Beach as the sun rises over the Pacific. Suitable for all experience levels, the session blends gentle vinyasa flow with breathwork and a closing meditation, led by two of Sydney's most popular wellness instructors. Mats are provided, though guests are welcome to bring their own. Afterwards, stick around for herbal tea and a light breakfast spread from a local organic cafe while chatting with other attendees. It's a peaceful, low-cost way to reset before the week ahead, rain or shine, with a covered backup location nearby.",
+      "imageUrl": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "title": "Sydney Multicultural Heritage Festival",
+      "category": "Culture",
+      "date": "1 November 2026",
+      "time": "12:00 PM",
+      "location": "Darling Harbour, Sydney",
+      "organiser": "Multicultural NSW",
+      "price": "Free",
+      "shortSummary": "A celebration of Sydney's diverse communities through food stalls, traditional performances, and craft markets.",
+      "description": "Darling Harbour comes alive with colour and sound as communities from across Sydney come together to celebrate the city's cultural diversity. Traditional dance and music performances run throughout the afternoon on the main stage, while surrounding stalls offer food, crafts, and cultural displays from more than thirty community groups. A dedicated children's area features storytelling and craft workshops themed around different cultural traditions. The festival is fully free to attend and designed to be an inclusive, family-friendly celebration of the languages, cuisines, and customs that make up modern Sydney, finishing with a fireworks display over the harbour at dusk.",
+      "imageUrl": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "title": "Sydney Startup & Innovation Expo",
+      "category": "Business",
+      "date": "12 November 2026",
+      "time": "9:30 AM",
+      "location": "Australian Technology Park, Eveleigh",
+      "organiser": "StartupNSW",
+      "price": "$150",
+      "shortSummary": "An expo connecting founders, investors, and corporate partners across Sydney's growing startup ecosystem.",
+      "description": "The Sydney Startup & Innovation Expo brings together over a hundred exhibiting startups with investors, corporate innovation teams, and government partners at the Australian Technology Park in Eveleigh. The day includes a series of panel discussions on scaling a business, raising early-stage capital, and navigating regulation, alongside structured networking sessions designed to connect founders directly with potential investors. A mentoring lounge offers free short sessions with experienced operators and advisors throughout the day. Whether you're launching your first venture or looking to invest in the next one, the expo is built around practical, high-value conversations rather than passive listening.",
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "title": "Sydney Charity Gala for Homelessness",
+      "category": "Charity",
+      "date": "21 November 2026",
+      "time": "6:30 PM",
+      "location": "The Star Event Centre, Pyrmont",
+      "organiser": "Hope for Sydney Foundation",
+      "price": "$85",
+      "shortSummary": "A formal charity dinner and auction raising funds for homelessness support services across Sydney.",
+      "description": "The Hope for Sydney Foundation's annual gala brings together community leaders, local businesses, and everyday supporters for an elegant evening of dinner, entertainment, and fundraising at The Star Event Centre. Guests enjoy a three-course meal alongside live music performances, with proceeds from ticket sales, a silent auction, and a raffle going directly toward emergency accommodation and support services for people experiencing homelessness in Sydney. Guest speakers, including service recipients and frontline caseworkers, share the real impact of the Foundation's work throughout the evening. Formal attire is requested, and tables can be booked individually or as a group.",
+      "imageUrl": "https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "title": "Family Fun Day at Taronga Zoo",
+      "category": "Family",
+      "date": "6 December 2026",
+      "time": "9:00 AM",
+      "location": "Taronga Zoo, Mosman",
+      "organiser": "Taronga Conservation Society",
+      "price": "$20",
+      "shortSummary": "A special family day at Taronga Zoo with keeper talks, animal encounters, and craft activities for kids.",
+      "description": "Taronga Zoo hosts a special family fun day packed with extra keeper talks, up-close animal encounters, and hands-on craft activities designed for younger visitors. Kids can join a scavenger hunt around the zoo grounds, meet conservation ambassadors, and take part in face painting and storytelling sessions near the amphitheatre. Ferry access from Circular Quay makes for a scenic start to the day, with harbour views from several vantage points inside the zoo. The discounted family entry price includes all standard exhibits and the day's bonus activities, making it an easy, low-stress outing for parents with young children.",
+      "imageUrl": "https://images.unsplash.com/photo-1476234251651-f353703a034d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "title": "Sydney Christmas Lights Spectacular",
+      "category": "Seasonal",
+      "date": "12 December 2026",
+      "time": "7:00 PM",
+      "location": "Darling Harbour, Sydney",
+      "organiser": "City of Sydney",
+      "price": "Free",
+      "shortSummary": "An evening light and projection show at Darling Harbour to kick off the Christmas season.",
+      "description": "Darling Harbour is transformed into a glowing festive wonderland for the City of Sydney's annual Christmas Lights Spectacular. The evening features a synchronised light and projection show across the harbourside buildings, timed to a soundtrack of festive music, alongside pop-up markets selling mulled wine, roasted chestnuts, and handmade gifts. A giant decorated Christmas tree anchors the main plaza, offering a popular photo spot for families. Food trucks and licensed bars line the promenade, and the show repeats several times throughout the evening so latecomers don't miss out. It's free to attend, though the waterfront gets busy, so arriving early secures the best viewing spots.",
+      "imageUrl": "https://images.unsplash.com/photo-1482517967863-00e15c9b44be?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "entityTotal": 12
+}

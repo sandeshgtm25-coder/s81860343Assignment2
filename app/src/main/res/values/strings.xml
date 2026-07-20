@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyEvents</string>
+
+    <!-- Login screen -->
+    <string name="login_hero_subtitle">Discover • Connect • Enjoy</string>
+    <string name="login_title">Welcome Back!</string>
+    <string name="login_subtitle">Sign in to view your dashboard</string>
+    <string name="hint_first_name">First Name</string>
+    <string name="hint_student_id">Student ID</string>
+    <string name="btn_login">Login</string>
+    <string name="error_first_name_required">First name cannot be empty</string>
+    <string name="error_student_id_required">Student ID cannot be empty</string>
+    <string name="error_student_id_invalid">Student ID must match format s1234567</string>
+    <string name="error_invalid_credentials">Invalid login credentials</string>
+
+    <!-- Dashboard screen -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="dashboard_greeting_format">%1$s, %2$s</string>
+    <string name="dashboard_greeting_morning">Good morning</string>
+    <string name="dashboard_greeting_afternoon">Good afternoon</string>
+    <string name="dashboard_greeting_evening">Good evening</string>
+    <string name="dashboard_subtitle">Here\'s what\'s on for you</string>
+    <string name="dashboard_empty">No items found</string>
+    <string name="dashboard_error_generic">Something went wrong. Please try again.</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_logout">Log out</string>
+    <string name="entity_image_desc">Event photo</string>
+    <string name="cta_view_details">View details</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_avatar">Profile avatar</string>
+    <string name="login_trust_note">Sign in with the credentials issued by your NIT3213 class</string>
+
+    <!-- Details screen -->
+    <string name="details_title">Details</string>
+</resources>

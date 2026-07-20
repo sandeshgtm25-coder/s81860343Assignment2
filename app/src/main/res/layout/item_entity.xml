@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="2dp"
+    android:layout_marginVertical="8dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    app:cardBackgroundColor="@color/surface_card"
+    app:cardCornerRadius="@dimen/radius_card"
+    app:cardElevation="5dp"
+    app:strokeWidth="0dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/imgEntity"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/card_image_height"
+            android:contentDescription="@string/entity_image_desc"
+            android:scaleType="centerCrop"
+            android:src="@drawable/event_placeholder"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.App.TopRoundedImage"
+            tools:src="@drawable/event_placeholder" />
+
+        <View
+            android:id="@+id/viewScrim"
+            android:layout_width="0dp"
+            android:layout_height="96dp"
+            android:background="@drawable/scrim_bottom"
+            app:layout_constraintBottom_toBottomOf="@id/imgEntity"
+            app:layout_constraintEnd_toEndOf="@id/imgEntity"
+            app:layout_constraintStart_toStartOf="@id/imgEntity" />
+
+        <TextView
+            android:id="@+id/tvIndexBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_pill_solid"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="4dp"
+            android:textColor="@color/on_primary"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@id/imgEntity"
+            app:layout_constraintTop_toTopOf="@id/imgEntity"
+            tools:text="01"
+            tools:backgroundTint="@color/accent_music" />
+
+        <TextView
+            android:id="@+id/tvEntityTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="14dp"
+            android:ellipsize="end"
+            android:letterSpacing="-0.01"
+            android:maxLines="1"
+            android:shadowColor="#66000000"
+            android:shadowDx="0"
+            android:shadowDy="1"
+            android:shadowRadius="4"
+            android:textColor="@color/on_primary"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/imgEntity"
+            app:layout_constraintEnd_toEndOf="@id/imgEntity"
+            app:layout_constraintStart_toStartOf="@id/imgEntity"
+            tools:text="To Kill a Mockingbird" />
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chipGroupMeta"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="14dp"
+            app:chipSpacingHorizontal="8dp"
+            app:chipSpacingVertical="8dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/imgEntity" />
+
+        <TextView
+            android:id="@+id/tvViewDetails"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="14dp"
+            android:drawablePadding="2dp"
+            android:gravity="center_vertical"
+            android:text="@string/cta_view_details"
+            android:textColor="@color/purple_primary"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            app:drawableEndCompat="@drawable/ic_chevron_right"
+            app:drawableTint="@color/purple_primary"
+            app:layout_constraintEnd_toEndOf="@id/chipGroupMeta"
+            app:layout_constraintTop_toBottomOf="@id/chipGroupMeta" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

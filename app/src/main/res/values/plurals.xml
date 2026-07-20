@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="dashboard_item_count">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+
+    <plurals name="dashboard_item_count_curated">
+        <item quantity="one">%d event curated for you</item>
+        <item quantity="other">%d events curated for you</item>
+    </plurals>
+</resources>
